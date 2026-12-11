@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>APRIAN MODS — Request, Tools, Premium Ori</title>
+<link rel="icon" type="image/png" href="logo.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="splash"><img src="logo.png" alt=""><b>APRIAN OFFICIAL</b></div>
+<script>try{if(sessionStorage.sp)document.getElementById("splash").remove();else sessionStorage.sp=1}catch(e){}</script>
+<div class="wrap">
+ <div class="top"><div class="lg bd"><img src="logo.png" alt="Logo APRIAN"></div><b>APRIAN MODS<small>official • est. 2026</small></b><span class="chip" id="clk">--:--</span><button class="chip" id="th" aria-label="Ganti tema">◐</button></div>
+ <section class="hero bd"><video autoplay muted loop playsinline preload="auto" poster="poster.jpg" aria-hidden="true" src="hero.mp4"></video><span class="tag">✔ VERIFIED • INDIHIANG</span><h1>APRIAN</h1><p style="min-height:1.5em"><b id="typ"></b><span class="cur">|</span></p><p>Semua request free, diproses admin. Tanpa ribet, tanpa login.</p><div class="cta"><button class="btn g" data-go="p1">Request Sekarang →</button><button class="btn w" data-go="p2">Coba Tools Gratis</button></div></section>
+ <div class="mq"><div>REQUEST FREE ★ 10 TOOLS GRATIS ★ PREMIUM ORI PLAYSTORE ★ ADMIN FAST RESPON ★ HARGA PELAJAR ★ REQUEST FREE ★ 10 TOOLS GRATIS ★ PREMIUM ORI PLAYSTORE ★ ADMIN FAST RESPON ★ HARGA PELAJAR ★&nbsp;</div></div>
+
+ <!-- REQUEST -->
+ <div class="page on" id="p1">
+  <h2>🔥 Request Free</h2><p class="sub"><span class="hm">Geser ke kanan, p</span><span class="dm">P</span>ilih jenis request, lalu isi form.</p>
+  <div class="row" id="cats"></div>
+  <div class="split"><div class="sl">
+  <h2>⭐ AM Premium Ori</h2><p class="sub">Bukan mod, bukan suntik. Original dari Playstore, garansi admin.</p>
+  <div class="plans">
+   <div class="plan a bd"><span class="pill">HEMAT</span><h3>👥 Publik</h3><div class="pr">Rp 2.000<span> /thn</span></div><ul><li>Akun publik (sharing)</li><li>Full fitur premium</li><li>Garansi admin</li><li>Proses cepat</li></ul><a class="btn w" href="https://sociabuzz.com/aprian_mods/tribe" target="_blank" rel="noopener">Beli Rp 2rb</a></div>
+   <div class="plan b bd"><i class="shn"></i><span class="pill">BEST</span><h3>🔒 Private</h3><div class="pr">Rp 5.000<span> /thn</span></div><ul><li>Akun punya sendiri</li><li>Lebih aman &amp; stabil</li><li>Prioritas admin</li><li>Garansi full 1 tahun</li></ul><a class="btn w" href="https://sociabuzz.com/aprian_mods/tribe" target="_blank" rel="noopener">Beli Rp 5rb</a></div>
+  </div>
+  <div class="why bd"><b>⚡ Kenapa beli di APRIAN?</b><br>Harga pelajar • Admin fast respon • Bayar via Sociabuzz • Testimoni banyak</div>
+  </div><div class="sr">
+  <div class="box bd" id="form"><h3>📩 Form Request Free</h3><p class="sub" style="margin:0">Tombol kirim membuka WhatsApp admin dengan pesan otomatis.</p>
+   <input id="rn" placeholder="Nama kamu *"><input id="rw" placeholder="Nomor WA, cth: 0812xxxx *" inputmode="tel">
+   <select id="rc"><option>🎮 Game Mod</option><option>🕹️ PPSPP</option><option>🎯 Cheat FF</option><option>💎 Aplikasi Premium</option><option>🔌 Port / Porting</option><option>📦 Request Lainnya</option></select>
+   <textarea id="rd" placeholder="Detail: nama game/aplikasi, versi, tipe HP, RAM... *"></textarea>
+   <button class="btn g" id="send">Kirim ke WhatsApp →</button><button class="btn w" id="sendm">Kirim via Email</button></div>
+  </div></div>
+ </div>
+
+ <!-- TOOLS -->
+ <div class="page" id="p2">
+  <h2>🛠️ Tools Gratis</h2><p class="sub">10 tools. Yang bertanda ↗ dialihkan ke situs converter lain.</p>
+  <div class="tchips" id="tchips"></div>
+
+  <div class="tool box bd on" data-t="qr"><h3>🔗 Link to QR</h3><input id="qi" placeholder="Tempel link kamu di sini..." inputmode="url"><button class="btn g" id="qb">Buat QR</button><div id="qo" style="margin-top:12px;text-align:center"></div></div>
+
+  <div class="tool box bd" data-t="wa"><h3>💬 Chat WA Link</h3><input id="wn" placeholder="Nomor WA: 0812xxxx" inputmode="tel"><textarea id="wm" placeholder="Pesan: Halo kak..."></textarea><button class="btn g" id="wb">Buat Link WA</button><div class="out" id="wo">Link akan muncul di sini...</div><button class="btn w" id="wc">Salin Link</button></div>
+
+  <div class="tool box bd" data-t="ftl"><h3>🖼️ Foto to Link ↗</h3><p class="sub" style="margin:4px 0 0">Upload foto di salah satu situs hosting gratis ini, lalu salin link yang muncul.</p>
+   <a class="btn g" href="https://catbox.moe" target="_blank" rel="noopener">Buka Catbox (permanen)</a><a class="btn c" href="https://tmpfiles.org" target="_blank" rel="noopener">Buka Tmpfiles (sementara)</a></div>
+
+  <div class="tool box bd" data-t="stk"><h3>😎 Foto Jadi Stiker</h3><p class="sub" style="margin:4px 0 0">Pilih foto → download → WA › Stiker › Tambah.</p><input type="file" id="sf" accept="image/*"><canvas id="sc" width="512" height="512" style="width:100%;display:none"></canvas><button class="btn" id="sd">Download Stiker 512×512</button></div>
+
+  <div class="tool box bd" data-t="fnt"><h3>✍️ Text Berbagi Font</h3><input id="ft" placeholder="Tulis teks kamu..." value="APRIAN"><div id="fl"></div></div>
+
+  <div class="tool box bd" data-t="vid"><h3>🎬 Video to MP4 / MP3 ↗</h3><p class="sub" style="margin:4px 0 0">Tempel link video di situs converter. Gunakan hanya untuk konten milikmu atau yang boleh diunduh.</p><a class="btn c" href="https://cobalt.tools" target="_blank" rel="noopener">Buka Converter</a></div>
+
+  <div class="tool box bd" data-t="tt"><h3>🎵 TikTok No Watermark</h3><p class="sub" style="margin:4px 0 0">Tempel link TikTok, tekan Proses.</p><input id="ttu" type="url" placeholder="https://vt.tiktok.com/..."><button class="btn p" id="ttb" onclick="ttGo()">Proses</button><div class="out" id="tto">Hasil muncul di sini.</div><a class="btn w" href="https://tikwm.com" target="_blank" rel="noopener">Cadangan: TikWM</a></div>
+
+  <div class="tool box bd" data-t="cmp"><h3>📉 Kompres Foto</h3><input type="file" id="cf" accept="image/*"><label class="sub" style="display:block;margin-top:12px">Kualitas: <b id="cqv">70</b>%</label><input type="range" id="cq" min="10" max="100" value="70"><select id="cm"><option value="0">Ukuran asli</option><option value="1920">Maks 1920px</option><option value="1280" selected>Maks 1280px</option><option value="720">Maks 720px</option></select><div class="out" id="co">Pilih foto dulu...</div><button class="btn g" id="cd">Download Hasil</button></div>
+
+  <div class="tool box bd" data-t="pw"><h3>🔐 Password Generator</h3><label class="sub" style="display:block;margin-top:8px">Panjang: <b id="plv">16</b></label><input type="range" id="pl" min="6" max="48" value="16"><label class="ck"><input type="checkbox" id="pu" checked>ABC</label><label class="ck"><input type="checkbox" id="pn" checked>123</label><label class="ck"><input type="checkbox" id="ps" checked>#$%</label><div class="out" id="po">—</div><button class="btn g" id="pg">Buat Password</button><button class="btn w" id="pc">Salin</button></div>
+
+  <div class="tool box bd" data-t="txt"><h3>🔤 Ubah Huruf &amp; Hitung Kata</h3><textarea id="tx" placeholder="Tempel teks di sini..."></textarea><div class="out" id="tn">0 kata • 0 karakter</div><button class="btn" id="t1">HURUF BESAR</button><button class="btn c" id="t2">huruf kecil</button><button class="btn p" id="t3">Title Case</button><button class="btn w" id="t4">Salin Teks</button></div>
+ </div>
+
+ <!-- ABOUT -->
+ <div class="page" id="p3">
+  <h2>ℹ️ Tentang APRIAN</h2><p class="sub">Follow semua biar gak ketinggalan update.</p>
+  <a class="link bd" href="https://sociabuzz.com/aprian_mods/tribe" target="_blank" rel="noopener"><div class="ic" style="background:var(--y)">🛒</div><div><b>Toko Sociabuzz</b><small>Beli AM Premium Ori + support admin</small></div><span class="ar">→</span></a>
+  <a class="link bd" href="https://www.tiktok.com/@aprian_mods" target="_blank" rel="noopener"><div class="ic" style="background:var(--p)">🎵</div><div><b>TikTok @aprian_mods</b><small>Konten seru APRIAN tiap hari</small></div><span class="ar">→</span></a>
+  <a class="link bd" href="https://www.youtube.com/@mlinyzz" target="_blank" rel="noopener"><div class="ic" style="background:var(--o)">▶️</div><div><b>YouTube @mlinyzz</b><small>Subscribe biar gak ketinggalan video baru</small></div><span class="ar">→</span></a>
+  <a class="link bd" href="https://whatsapp.com/channel/0029VbELhhX6GcG68V81Bo0U" target="_blank" rel="noopener"><div class="ic" style="background:var(--c)">💬</div><div><b>Saluran WhatsApp</b><small>Join biar dapat info terbaru dari APRIAN</small></div><span class="ar">→</span></a>
+  <div class="box bd" style="text-align:center;background:var(--c);color:#111"><img class="devlogo" src="logo.png" alt="Logo APRIAN"><h3>Developer APRIAN</h3><p style="font-size:14px;margin:6px 0">Halo, gue APRIAN. Fokus bikin tools gratis, request game, dan jualan premium ori yang amanah.</p><p style="font:700 12px monospace">📍 Indihiang, Jawa Barat<br>✉️ hagizh295@gmail.com</p><a class="btn w" href="https://sociabuzz.com/aprian_mods/tribe" target="_blank" rel="noopener">Support Admin</a></div>
+  <div class="box bd"><h3>📜 Rules APRIAN</h3><ol style="padding-left:20px;font-size:14px;line-height:1.7;margin:6px 0 0"><li>Jangan spam request, 1× aja cukup.</li><li>Jangan sebar link phising mengatasnamakan APRIAN.</li><li>Request cheat hanya untuk edukasi.</li><li>Pembelian AM Premium hanya lewat link Sociabuzz resmi.</li><li>Hargai admin, admin juga manusia.</li></ol></div>
+ </div>
+ <footer>© 2026 APRIAN • Made with ❤️ in Indihiang</footer>
+</div>
+<div class="dock"><div class="bd"><span class="ind"></span><button data-p="p1" class="on"><i><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></i>Request</button><button data-p="p2"><i><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5 5L3 18l3 3 6.7-6.7a4 4 0 0 0 5-5l-2.4 2.4-2.6-.6-.6-2.6z"/></svg></i>Tools</button><button data-p="p3"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></i>Tentang</button></div></div>
+<div id="toast"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
